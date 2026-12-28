@@ -1,5 +1,5 @@
 import Proofs.CyclicPryms.CP_A1_SymplecticPfaffian
-import Proofs.Shared.SH_G1_WirtingerWeil
+import LocalShared.SH_G1_WirtingerWeil
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 /-!

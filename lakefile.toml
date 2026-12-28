@@ -1,6 +1,6 @@
 name = "cyclic_prym_hodge_degrees"
 version = "0.1.0"
-defaultTargets = ["CyclicPryms", "ProofsSharedLocal", "ProofsCyclicPryms"]
+defaultTargets = ["CyclicPryms", "LocalShared", "ProofsCyclicPryms"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -32,7 +32,7 @@ name = "CyclicPryms"
 weakLeanArgs = ["--trust=0"]
 
 [[lean_lib]]
-name = "ProofsSharedLocal"
+name = "LocalShared"
 roots = ["Proofs.Shared.SH_G1_WirtingerWeil"]
 weakLeanArgs = ["--trust=0"]
 
